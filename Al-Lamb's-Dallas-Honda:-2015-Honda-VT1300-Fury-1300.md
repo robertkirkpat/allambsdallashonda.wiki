@@ -1,0 +1,7 @@
+![2](http://i.imgur.com/RApWk6w.jpg)
+
+**[Honda’s VT1300CX Fury](https://www.dallashonda.com/street/cruiser/2015-fury-1300/)** is a chopper that is unparalleled. Its’ distinctive design will turn heads and start conversations. The torque-heavy 1312cc V-twin has a sound like no other, and our classic chopper-style accessories will make the radical Fury Chopper your own personal chariot. It’s the **[bike](http://www.cyclesoup.com/dealers/30939)** you’ve been dreaming about. How do we know? Just settle into the comfortable seat, turn the key, fire up the best of an engine – and find out for yourself.
+
+Comparable to custom-house choppers that cost 10 times as much, the Fury 1300 works and rides twice as well. It’s a chopper, so you know it’s all about its engine – a powerful 1312cc, 52° V-twin with a single-pin crankshaft and dual balancers. The Custom Fury has plenty of torque—and the feel you expect from a V-twin. Boasting innovative features like Programmed Fuel Injection, custom-cast wheels and a uniquely designed shaft drive, the VT1300CX Fury is a statement of **[Honda](http://www.dealernews.com/dealernews/article/al-lambs-dallas-honda)** engineering.
+
+Radically styled, the Fury 1300 includes a seamless fuel tank, single-shock rear suspension system and an aluminum swingarm. Its offers a long rake at the front end and a hard-tail look to the rear, as well as a wheelbase at a full 71.2 inches between axles. The Custom Fury is the right combination of style and substance.
